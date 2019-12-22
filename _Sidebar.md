@@ -4,3 +4,6 @@
 ### Fichiers principaux
 * [Master](https://github.com/etu40627/Projet-Janvier-2020/wiki/Master)
 * [Slave](https://github.com/etu40627/Projet-Janvier-2020/wiki/Slave)
+
+### Fichier objects
+* [Connection](https://github.com/etu40627/Projet-Janvier-2020/wiki/Connection)
