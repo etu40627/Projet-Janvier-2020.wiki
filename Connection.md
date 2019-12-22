@@ -141,11 +141,31 @@ Cette méthode est appelée lorsque la connexion est perdue. Elle supprime immé
 
 </details>
 
-Dans cette méthode, la liste 'registered_connections' est parcourue jusqu'à ce que l'objet exécutant la méthode se trouve elle-même (self). Lorsque c'est le cas, la boucle est interrompue en retenant l'index à laquelle elle s'est arrêtée. L'objet est ensuite supprimer de la liste
+Dans cette méthode, la liste 'registered_connections' est parcourue jusqu'à ce que l'objet exécutant la méthode se trouve elle-même (self). Lorsque c'est le cas, la boucle est interrompue en retenant l'index à laquelle elle s'est arrêtée. L'objet est ensuite supprimé de la liste
 
 * ### receiver(self)
 
 Cette méthode a un fonctionnement similaire à la fonction du même nom dans le fichier Slave. Elle est néanmoins simplifiée car il n'y a pas besoin d'un système de tentative de connexion, celui-ci étant géré par le Slave lui-même
+
+<details>
+
+<summary>receiver</summary>
+
+```python
+def receiver(self):
+    while True:
+        try:
+            msg = self.socket.recv(1024)
+            if not msg:
+                break
+            print(time.ctime(), self.addr, ":", msg.decode())
+        except socket.error:
+            print("Connection with", self.addr, "ceased. Removing...")
+            self.unregister()
+            break
+```
+
+</details>
 
 ***
 
