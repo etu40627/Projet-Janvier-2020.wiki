@@ -81,7 +81,7 @@ class Connection(object):
 
 ***
 
-### L'initialisation
+### Initialisation
 
 ```python
     def __init__(self, cli_socket, addr):
