@@ -11,6 +11,7 @@
 * [KeyLogger](https://github.com/etu40627/Projet-Janvier-2020/wiki/KeyLogger)
 
 ### Fichiers manager
+* [CommandsManager](https://github.com/etu40627/Projet-Janvier-2020/wiki/CommandsManager)
 
 ### YAMLLib
 * [YAMLConfiguration](https://github.com/etu40627/Projet-Janvier-2020/wiki/YAMLConfiguration)
