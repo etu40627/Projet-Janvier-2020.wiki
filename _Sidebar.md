@@ -15,6 +15,7 @@
 * [CommunicationManager](https://github.com/etu40627/Projet-Janvier-2020/wiki/CommunicationManager)
 * [ConfigManager](https://github.com/etu40627/Projet-Janvier-2020/wiki/ConfigManager)
 * [DOSManager](https://github.com/etu40627/Projet-Janvier-2020/wiki/DOSManager)
+* [LogManager](https://github.com/etu40627/Projet-Janvier-2020/wiki/LogManager)
 
 ### YAMLLib
 * [YAMLConfiguration](https://github.com/etu40627/Projet-Janvier-2020/wiki/YAMLConfiguration)
