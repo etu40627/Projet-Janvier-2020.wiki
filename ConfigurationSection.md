@@ -76,7 +76,7 @@ class ConfigurationSection(object):
 
 ***
 
-## Champs
+### Champs
 
 * content, le contenu de cette section (= sous dictionnaire)
 * configuration, le YAMLConfiguration auquel cette section est rattaché
@@ -84,7 +84,7 @@ class ConfigurationSection(object):
 
 ***
 
-## Initialisation
+### Initialisation
 
 ConfigurationSection n'est (normalement) jamais initialisé par l'utilisateur final car son instance est supposée toujours obtenue au travers de la méthode get_configuration_section de YAMLConfiguration
 
@@ -99,9 +99,9 @@ def __init__(self, content, configuration, section_name):
 
 ***
 
-## Méthodes
+### Méthodes
 
-* ## get(self, key)
+* ### get(self, key)
 
 Récupère simplement la valeur de la clé passé en paramètre
 
@@ -113,7 +113,7 @@ def get(self, key):
         print("Unable to get key value")
 ```
 
-* ## set(self, key, value)
+* ### set(self, key, value)
 
 Cette méthode permet de créer une nouvelle paire de clé-valeur dans la section. Une chose à noté est:
 
@@ -138,7 +138,7 @@ def set(self, key, value):
 
 </details>
 
-* ## contains(self, key)
+* ### contains(self, key)
 
 contains renvoi True ou False si la clé passée en paramètre est présente dans la section
 
