@@ -19,6 +19,8 @@ initialise la variable 'file' à un dictionnaire, et non un objet quelconque rep
 
 * Dans l'état actuel, il n'est pas encore possible de créer une section à partir d'une autre
 
+Tutoriel facile à comprendre pour l'utilisation de yaml: https://stackabuse.com/reading-and-writing-yaml-to-a-file-in-python/
+
 Maintenant, la totalité du fichier YAMLConfiguration.py:
 
 <details>
