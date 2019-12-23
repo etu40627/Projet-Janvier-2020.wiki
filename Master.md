@@ -105,4 +105,4 @@ Toutes les évaluations de commandes passent par le CommandsManager, centralisan
 
 La 2e ligne permet de lire et évaluer la commande coté serveur, prenant action sur celle-ci si nécessaire (pour la commande 'dos' par example)
 
-La 3e ligne, Connection.Connection.send_all(msg), utilise une méthode static pour envoyer la commande à tous les esclaves enregistrés, simplifiant la compréhension du code et améliorant la réutilisation du code
+La 3e ligne, Connection.Connection.send_all(msg), utilise une méthode static pour envoyer la commande à tous les esclaves enregistrés, simplifiant la compréhension du code et améliorant la réutilisation de celui-ci
