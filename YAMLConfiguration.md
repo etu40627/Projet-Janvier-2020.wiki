@@ -172,3 +172,91 @@ def get(self, key):
     except:
         print("Unable to get key value")
 ```
+
+* ### get_configuration_section(self, key)
+
+C'est là que l'intérêt d'utiliser YAMLConfiguration est visible: get_configuration_section permet, d'une manière intuitive (et en une seule ligne), de récupérer un sous dictionnaire du fichier avec la clé passée en paramètre
+
+```python
+if file is not None:
+    for section in file:
+        if section == key:
+```
+
+Ce bout de code permet donc de comparer chaque clé du fichier à celle passée en paramètre, jusqu'à ce qu'elle soient identique
+
+```python
+configuration_section = ConfigurationSection.ConfigurationSection(file[section], self, key)
+
+return configuration_section
+```
+
+Une ConfigurationSection est donc créée et renvoyé lorsque la clé a été trouvé
+
+<details>
+
+<summary>get_configuration_section</summary>
+
+```python
+    def get_configuration_section(self, key):
+        configuration_section = None
+
+        with open(self.file_name, 'r') as _file_:
+            file = yaml.load(_file_, Loader=yaml.FullLoader)
+
+        if file is not None:
+            for section in file:
+                if section == key:
+                    configuration_section = ConfigurationSection.ConfigurationSection(file[section], self, key)
+
+        return configuration_section
+```
+
+</details>
+
+On constate donc facilement le gain de temps...
+
+* ### create_configuration_section(self, key)
+
+Un autre bon example de gain de temps. create_configuration_section permet de créer un nouveau sous dictionnaire (vide), avec comme clé celle passée en paramètre, et de la renvoyer (afin d'éviter de devoir utiliser la méthode précédente dans le cas où on désirerait l'éditer immédiatement)
+
+<details>
+
+<summary>get_configuration_section</summary>
+
+```python
+def create_configuration_section(self, key):
+    with open(self.file_name, 'r') as _file_:
+        file = yaml.load(_file_, Loader=yaml.FullLoader)
+
+    # We assign another variable name so it's easier to understand what's done
+    content = file
+    content[key] = {}
+
+    with open(self.file_name, 'w') as _file_:
+        yaml.dump(content, _file_)
+
+    return ConfigurationSection.ConfigurationSection(content[key], self, key)
+```
+
+</details>
+
+* ### modify_content(self, keymap)
+
+Cette méthode n'est utilisé que entre ConfigurationSection -> YAMLConfiguration. Elle permet, lors d'une modification d'une ConfigurationSection (=sous dictionnaire), de "donner" au YAMLConfiguration correspondant les changement de celle-ci
+
+```python
+def modify_content(self, keymap):
+    for key in keymap:
+        self.content[key] = keymap[key]
+```
+
+* ### save(self)
+
+Comme son nom l'indique, cette méthode permet d'écrire les changements dans le fichier. En effet, lorsque des changements sont faits dans des ConfigurationSection, ils ne sont pas immédiatement écrits
+
+```python
+def save(self):
+    with open("ddos.yml", 'w') as _file_:
+        yaml.dump(self.content, _file_)
+```
