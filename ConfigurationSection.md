@@ -1,4 +1,4 @@
-##ConfigurationSection
+## ConfigurationSection
 
 ConfigurationSection(ainsi que YAMLConfiguration) a été créé afin de grandement simplifier l'utilisation des fichiers YAML. la bibliothèque [yaml](https://pyyaml.org/wiki/PyYAMLDocumentation) simplifiant un peu son utilisation, l'utilisation des dictionnaires générés par 'yaml' lors de la lecture de fichiers peut rester complex
 
