@@ -12,3 +12,4 @@
 
 ### YAMLLib
 * [YAMLConfiguration](https://github.com/etu40627/Projet-Janvier-2020/wiki/YAMLConfiguration)
+* [ConfigurationSection](https://github.com/etu40627/Projet-Janvier-2020/wiki/ConfigurationSection)
