@@ -222,7 +222,7 @@ Un autre bon example de gain de temps. create_configuration_section permet de cr
 
 <details>
 
-<summary>get_configuration_section</summary>
+<summary>create_configuration_section</summary>
 
 ```python
 def create_configuration_section(self, key):
