@@ -32,7 +32,7 @@ import yaml
 
 
 """
-The YAMLConfiguration object has been created in order to save time and effort when using yaml files
+The YAMLConfiguration class has been created in order to save time and effort when using yaml files
 
 The purpose of it is to create easy to understand methods with obvious names to get rid of the dictionary manipulations
 when we need to edit such files
