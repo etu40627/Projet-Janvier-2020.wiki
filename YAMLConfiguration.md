@@ -1,6 +1,6 @@
 ## YAMLConfiguration
 
-YAMLConfiguration (ainsi que ConfigurationSection) a été créé afin de grandement simplifier l'utilisation des fichiers YAML. la bibliothèque [yaml](https://pyyaml.org/wiki/PyYAMLDocumentation) simplifiant un peu son utilisation, l'utilisation des dictionary générés par 'yaml' lors de la lecture de fichiers peut rester complex
+YAMLConfiguration (ainsi que ConfigurationSection) a été créé afin de grandement simplifier l'utilisation des fichiers YAML. la bibliothèque [yaml](https://pyyaml.org/wiki/PyYAMLDocumentation) simplifiant un peu son utilisation, l'utilisation des dictionnaires générés par 'yaml' lors de la lecture de fichiers peut rester complex
 
 #### Choses à savoir avant de commencer la lecture de ces 2 classes:
 
