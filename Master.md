@@ -77,7 +77,7 @@ cette ligne nous permet de récupérer le socket et l'adresse de la machine main
 Connection.Connection(cli_sock, addr).send_message("Connected")
 ```
 
-Via l'utilisation d'un objet appelé Connection, on enregistre la connexion établie afin de faciliter la communication avec le nouvel esclave. L'explication sur Connection est expliquée ailleurs dans la partie 'Objects'
+Via l'utilisation d'un objet appelé Connection, on enregistre la connexion établie afin de faciliter la communication avec le nouvel esclave. L'explication sur Connection est donnée ailleurs dans la partie 'Objects'
 
 ```python
 if ConfigManager.save_ip:
