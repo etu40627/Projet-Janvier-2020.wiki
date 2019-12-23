@@ -145,4 +145,9 @@ def check_current_time(self):
 
 * ### initialize(self)
 
-Cette méthode a pour but de démarré un nouveau thread pour 'check_current_time' et est censé être appelé immédiatement après avoir créé une instance de DOSAttack. Le choix de créer cette méthode est là purement par intuitivité lors de l'utilisation de DOSAttack
+Cette méthode a pour but de démarrer un nouveau thread pour 'check_current_time' et est censé être appelé immédiatement après avoir créé une instance de DOSAttack. Le choix de créer cette méthode est là purement par intuitivité lors de l'utilisation de DOSAttack
+
+```python
+def initialize(self):
+        threading.Thread(target=self.check_current_time).start()
+```
