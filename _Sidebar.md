@@ -1,5 +1,6 @@
 ### Général
 * [Home](https://github.com/etu40627/Projet-Janvier-2020/wiki)
+* [Utilisation](https://github.com/etu40627/Projet-Janvier-2020/wiki/Utilisation)
 
 ### Fichiers principaux
 * [Master](https://github.com/etu40627/Projet-Janvier-2020/wiki/Master)
